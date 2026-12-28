@@ -3,7 +3,7 @@ from langchain_core.output_parsers import StrOutputParser
 from langchain_ollama import OllamaLLM
 import streamlit as st 
 
-
+# Title
 st.title("ChatBuddy ❤️")
 
 
