@@ -16,9 +16,12 @@ prompt = ChatPromptTemplate.from_messages([
 
 llm = OllamaLLM(model="llama2")
 
+
 output_parser = StrOutputParser()
 
 chain = prompt | llm | output_parser
 
 if input_txt:
     st.write(chain.invoke({"query":input_txt}))
+
+    
